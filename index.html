@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GURU</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon.svg">
+    <meta name="theme-color" content="#06b6d4">
+</head>
+<body id="top">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#" class="brand" aria-label="GURU home">
+                <svg class="logo" width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+                    </defs>
+                    <rect width="40" height="40" rx="8" fill="url(#lg)"></rect>
+                    <text x="50%" y="58%" text-anchor="middle" font-family="Verdana, sans-serif" font-size="12" font-weight="700" fill="white">GURU</text>
+                </svg>
+                <span class="brand-text">GURU</span>
+            </a>
+
+            <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="hamburger" aria-hidden="true"></span>
+            </button>
+
+            <nav id="primary-navigation" class="primary-nav" role="navigation">
+                <ul class="nav-list">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#footer">Footer</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Design • Build • Launch</p>
+                <h1>Design and ship beautiful websites that convert.</h1>
+                <p class="lead">We help teams and freelancers craft fast, accessible, and delightful web experiences — with clear components that scale.</p>
+
+                <ul class="hero-features">
+                    <li>Fast & accessible by default</li>
+                    <li>Reusable components & docs</li>
+                    <li>Works across devices and teams</li>
+                </ul>
+
+                <div class="hero-ctas">
+                    <a href="#pricing" class="btn btn-primary">Start free</a>
+                    <a href="#contact" class="btn btn-ghost">Book a demo</a>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <img src="https://picsum.photos/seed/hero/640/380" alt="Illustration showing product"/>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials container">
+            <h2>What our customers say</h2>
+            <p class="muted">Short quotes from real customers — honest and specific.</p>
+
+            <div class="test-grid">
+                <figure class="testimonial">
+                    <img class="avatar" src="https://i.pravatar.cc/64?img=12" alt="Photo of Anika">
+                    <blockquote>“They delivered a clean product ahead of schedule — the site looks and feels premium.”</blockquote>
+                    <figcaption><strong>Anika Rivera</strong>, Product Lead at BrightCo</figcaption>
+                </figure>
+
+                <figure class="testimonial">
+                    <img class="avatar" src="https://i.pravatar.cc/64?img=5" alt="Photo of Mark">
+                    <blockquote>“Great attention to detail and accessibility — our conversion improved immediately.”</blockquote>
+                    <figcaption><strong>Mark Chen</strong>, Founder at FlowApps</figcaption>
+                </figure>
+
+                <figure class="testimonial">
+                    <img class="avatar" src="https://i.pravatar.cc/64?img=8" alt="Photo of Sophie">
+                    <blockquote>“Fast turnaround and excellent support — worked through the whole launch with us.”</blockquote>
+                    <figcaption><strong>Sophie Martin</strong>, Marketing at Nova</figcaption>
+                </figure>
+            </div>
+        </section>
+
+
+
+
+
+        <section id="gallery" class="gallery container">
+            <h2>Gallery</h2>
+            <p class="muted">A few examples of projects and visuals.</p>
+
+            <div class="gallery-grid">
+                <button class="gallery-item" data-src="https://picsum.photos/seed/pic1/1000/700" data-srcset="https://picsum.photos/seed/pic1/1000/700 1000w, https://picsum.photos/seed/pic1/1600/1120 1600w"><img src="https://picsum.photos/seed/pic1/400/260" srcset="https://picsum.photos/seed/pic1/400/260 400w, https://picsum.photos/seed/pic1/800/520 800w" sizes="(max-width:760px) 50vw, 33vw" alt="Gallery item 1"></button>
+                <button class="gallery-item" data-src="https://picsum.photos/seed/pic2/1000/700" data-srcset="https://picsum.photos/seed/pic2/1000/700 1000w, https://picsum.photos/seed/pic2/1600/1120 1600w"><img src="https://picsum.photos/seed/pic2/400/260" srcset="https://picsum.photos/seed/pic2/400/260 400w, https://picsum.photos/seed/pic2/800/520 800w" sizes="(max-width:760px) 50vw, 33vw" alt="Gallery item 2"></button>
+                <button class="gallery-item" data-src="https://picsum.photos/seed/pic3/1000/700" data-srcset="https://picsum.photos/seed/pic3/1000/700 1000w, https://picsum.photos/seed/pic3/1600/1120 1600w"><img src="https://picsum.photos/seed/pic3/400/260" srcset="https://picsum.photos/seed/pic3/400/260 400w, https://picsum.photos/seed/pic3/800/520 800w" sizes="(max-width:760px) 50vw, 33vw" alt="Gallery item 3"></button>
+                <button class="gallery-item" data-src="https://picsum.photos/seed/pic4/1000/700" data-srcset="https://picsum.photos/seed/pic4/1000/700 1000w, https://picsum.photos/seed/pic4/1600/1120 1600w"><img src="https://picsum.photos/seed/pic4/400/260" srcset="https://picsum.photos/seed/pic4/400/260 400w, https://picsum.photos/seed/pic4/800/520 800w" sizes="(max-width:760px) 50vw, 33vw" alt="Gallery item 4"></button>
+                <button class="gallery-item" data-src="https://picsum.photos/seed/pic5/1000/700" data-srcset="https://picsum.photos/seed/pic5/1000/700 1000w, https://picsum.photos/seed/pic5/1600/1120 1600w"><img src="https://picsum.photos/seed/pic5/400/260" srcset="https://picsum.photos/seed/pic5/400/260 400w, https://picsum.photos/seed/pic5/800/520 800w" sizes="(max-width:760px) 50vw, 33vw" alt="Gallery item 5"></button>
+                <button class="gallery-item" data-src="https://picsum.photos/seed/pic6/1000/700" data-srcset="https://picsum.photos/seed/pic6/1000/700 1000w, https://picsum.photos/seed/pic6/1600/1120 1600w"><img src="https://picsum.photos/seed/pic6/400/260" srcset="https://picsum.photos/seed/pic6/400/260 400w, https://picsum.photos/seed/pic6/800/520 800w" sizes="(max-width:760px) 50vw, 33vw" alt="Gallery item 6"></button>
+            </div>
+
+            <div class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+                <button class="lightbox-close" aria-label="Close">✕</button>
+                <img class="lightbox-img" src="" alt="">
+            </div>
+        </section>
+
+
+<section id="slider" class="slider">
+    <h2>Showcase</h2>
+    <p class="muted">A few highlights and presentations.</p>
+
+    <div class="carousel" aria-roledescription="carousel">
+        <div class="slides">
+<div class="slide" data-index="0"> <img loading="lazy" src="https://picsum.photos/seed/slide1/1000/520" srcset="https://picsum.photos/seed/slide1/640/333 640w, https://picsum.photos/seed/slide1/1000/520 1000w, https://picsum.photos/seed/slide1/1600/832 1600w" sizes="(max-width: 600px) 100vw, 1100px" alt="Slide 1"> <div class="slide-caption">Modern dashboards and clean UI patterns.</div> </div> <div class="slide" data-index="1"> <img loading="lazy" src="https://picsum.photos/seed/slide2/1000/520" srcset="https://picsum.photos/seed/slide2/640/333 640w, https://picsum.photos/seed/slide2/1000/520 1000w, https://picsum.photos/seed/slide2/1600/832 1600w" sizes="(max-width: 600px) 100vw, 1100px" alt="Slide 2"> <div class="slide-caption">Collaborate with your team in real time.</div> </div> <div class="slide" data-index="2"> <img loading="lazy" src="https://picsum.photos/seed/slide3/1000/520" srcset="https://picsum.photos/seed/slide3/640/333 640w, https://picsum.photos/seed/slide3/1000/520 1000w, https://picsum.photos/seed/slide3/1600/832 1600w" sizes="(max-width: 600px) 100vw, 1100px" alt="Slide 3"> <div class="slide-caption">Scale with confidence as you grow.</div> </div> <div class="slide" data-index="3"> <img loading="lazy" src="https://picsum.photos/seed/slide4/1000/520" srcset="https://picsum.photos/seed/slide4/640/333 640w, https://picsum.photos/seed/slide4/1000/520 1000w, https://picsum.photos/seed/slide4/1600/832 1600w" sizes="(max-width: 600px) 100vw, 1100px" alt="Slide 4"> <div class="slide-caption">Design systems that scale with your product.</div> </div> <div class="slide" data-index="4"> <img loading="lazy" src="https://picsum.photos/seed/slide5/1000/520" srcset="https://picsum.photos/seed/slide5/640/333 640w, https://picsum.photos/seed/slide5/1000/520 1000w, https://picsum.photos/seed/slide5/1600/832 1600w" sizes="(max-width: 600px) 100vw, 1100px" alt="Slide 5"> <div class="slide-caption">Optimized for accessibility and performance.</div> </div> <div class="slide" data-index="5"> <img loading="lazy" src="https://picsum.photos/seed/slide6/1000/520" srcset="https://picsum.photos/seed/slide6/640/333 640w, https://picsum.photos/seed/slide6/1000/520 1000w, https://picsum.photos/seed/slide6/1600/832 1600w" sizes="(max-width: 600px) 100vw, 1100px" alt="Slide 6"> <div class="slide-caption">Built-in patterns for faster delivery.</div> </div> <div class="slide" data-index="6"> <img loading="lazy" src="https://picsum.photos/seed/slide7/1000/520" srcset="https://picsum.photos/seed/slide7/640/333 640w, https://picsum.photos/seed/slide7/1000/520 1000w, https://picsum.photos/seed/slide7/1600/832 1600w" sizes="(max-width: 600px) 100vw, 1100px" alt="Slide 7"> <div class="slide-caption">Integrates easily with your workflow and tools.</div> </div> <div class="slide" data-index="7"> <img loading="lazy" src="https://picsum.photos/seed/slide8/1000/520" srcset="https://picsum.photos/seed/slide8/640/333 640w, https://picsum.photos/seed/slide8/1000/520 1000w, https://picsum.photos/seed/slide8/1600/832 1600w" sizes="(max-width: 600px) 100vw, 1100px" alt="Slide 8"> <div class="slide-caption">Beautiful visuals and consistent branding.</div> </div>
+        </div> 
+
+
+        <button type="button" class="carousel-prev" aria-label="Previous">‹</button>
+        <button type="button" class="carousel-next" aria-label="Next">›</button>
+
+        <div class="carousel-dots" role="tablist" aria-label="Slide dots"></div>
+    </div>
+</section>
+
+
+        <section id="about" class="about container">
+            <div class="about-inner">
+                <div class="about-media" aria-hidden="true">
+                    <img src="https://picsum.photos/seed/about/640/420" alt="Team working together" />
+                </div>
+                <div class="about-content">
+                    <h2>About us</h2>
+                    <p class="muted">We’re a small team focused on building thoughtful web products that help teams move faster. We care about performance, accessibility, and simplicity.</p>
+                    <ul class="about-list">
+                        <li>Built with best practices and accessibility in mind</li>
+                        <li>Fast, modern components</li>
+                        <li>Affordable and scalable</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <h2>Why choose us</h2>
+            <p class="muted">Small, focused features that make your life easier.</p>
+
+            <div class="features-intro">
+                <p class="muted">Everything we build is designed to be fast, accessible, and easy to scale. Below are some of the specific capabilities that set us apart.</p>
+                <a href="#pricing" class="btn btn-primary small">See plans</a>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card" style="--i:0">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Blazing performance</h3>
+                    <p class="muted">Tiny bundles, smart caching, and optimized assets for instant loads.</p>
+                </article>
+
+                <article class="feature-card" style="--i:1">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Security & privacy</h3>
+                    <p class="muted">Secure defaults, sensible cookies, and privacy-aware patterns.</p>
+                </article>
+
+                <article class="feature-card" style="--i:2">
+                    <div class="feature-icon">♿</div>
+                    <h3>Accessibility first</h3>
+                    <p class="muted">Keyboard navigation, ARIA where needed, and high-contrast support.</p>
+                </article>
+
+                <article class="feature-card" style="--i:3">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Integrations</h3>
+                    <p class="muted">Connect with analytics, auth providers, and third-party tools easily.</p>
+                </article>
+
+                <article class="feature-card" style="--i:4">
+                    <div class="feature-icon">⚙️</div>
+                    <h3>Customizable</h3>
+                    <p class="muted">Flexible components and theming that match your brand and workflow.</p>
+                </article>
+
+                <article class="feature-card" style="--i:5">
+                    <div class="feature-icon">📈</div>
+                    <h3>Built-in analytics</h3>
+                    <p class="muted">Actionable metrics to help you improve conversion and UX.</p>
+                </article>
+
+                <article class="feature-card" style="--i:6">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Developer-friendly</h3>
+                    <p class="muted">Great docs, examples, and a fast local dev experience.</p>
+                </article>
+
+                <article class="feature-card" style="--i:7">
+                    <div class="feature-icon">💬</div>
+                    <h3>Dedicated support</h3>
+                    <p class="muted">SLA options and a friendly support team for when you need help.</p>
+                </article>
+
+                <article class="feature-card" style="--i:8">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Global delivery</h3>
+                    <p class="muted">CDN-backed hosting and edge delivery for global performance.</p>
+                </article>
+            </div>
+
+            <div class="feature-highlight">
+                <div class="highlight-media">
+                    <img src="https://picsum.photos/seed/highlight/800/420" alt="Team collaborating" />
+                </div>
+                <div class="highlight-copy">
+                    <h3>Designed for teams & growth</h3>
+                    <p class="muted">Collaboration tools, role-based permissions, and audit-ready logs make it easier to scale your product and ship confidently.</p>
+                    <a class="btn btn-ghost" href="#contact">Schedule a demo</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <h2>Pricing</h2>
+            <p class="muted">Simple plans for individuals and teams.</p>
+
+            <div class="pricing-grid">
+                <div class="plan">
+                    <h3>Starter</h3>
+                    <p class="price">Free</p>
+                    <ul class="muted">
+                        <li>Up to 3 projects</li>
+                        <li>Basic support</li>
+                    </ul>
+                    <div class="plan-actions">
+                        <a class="btn btn-ghost" href="#">Get started</a>
+                        <a class="plan-contact" href="#contact" data-plan="Starter">Contact</a>
+                    </div>
+                </div>
+
+                <div class="plan popular">
+                    <div class="ribbon">Most popular</div>
+                    <h3>Pro</h3>
+                    <p class="price">$12<span>/mo</span></p>
+                    <ul class="muted">
+                        <li>Unlimited projects</li>
+                        <li>Priority support</li>
+                        <li>Team collaboration</li>
+                        <li>Advanced integrations</li>
+                    </ul>
+                    <div class="plan-actions">
+                        <a class="btn btn-primary" href="#">Choose Pro</a>
+                        <a class="plan-contact" href="#contact" data-plan="Pro">Contact</a>
+                    </div>
+                </div>
+
+                <div class="plan">
+                    <h3>Enterprise</h3>
+                    <p class="price">Contact</p>
+                    <ul class="muted">
+                        <li>Custom SLA</li>
+                        <li>Dedicated support</li>
+                    </ul>
+                    <div class="plan-actions">
+                        <a class="btn btn-ghost" href="#">Contact sales</a>
+                        <a class="plan-contact" href="#contact" data-plan="Enterprise">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact container">
+            <h2>Contact</h2>
+            <p class="muted">Have a question, need a quote, or want a demo? Use the form or pick a slot to speak with us.</p>
+
+            <div class="contact-split">
+                <div class="contact-details">
+                    <h3>Contact details</h3>
+                    <p class="muted">We usually reply within one business day.</p>
+                    <ul>
+                        <li>Phone: <a href="tel:+03108687003">+ 0310 8687003</a></li>
+                        <li>Email: <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl">faisalahmad7264@gmail.com</a></li>
+                        <li>Address: 123 Main St, Suite 100, San Francisco, CA</li>
+                    </ul>
+
+                    <p style="margin-top:0.6rem"><a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Schedule a demo</a></p>
+                    <p class="muted" style="margin-top:0.5rem">Or select a plan's Contact button and the form will pre-fill the plan for faster replies.</p>
+                </div>
+
+                <div class="contact-form-wrap">
+                    <div class="selected-plan" aria-live="polite" style="margin-bottom:0.6rem;color:var(--muted);"></div>
+                    <form class="contact-form" novalidate>
+                        <input type="hidden" name="plan" id="contact-plan" value="">
+                        <div class="form-row"><label for="name">Name</label><input id="name" name="name" type="text" required></div>
+                        <div class="form-row"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+                        <div class="form-row"><label for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
+                        <div class="form-row"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+                        <div class="form-actions"><button type="submit" class="btn btn-primary">Send message</button><div class="form-status" aria-live="polite"></div></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="map" class="map container">
+            <h2>Our location</h2>
+            <p class="muted">Find us on the map — tap to open in a new tab for directions.</p>
+
+            <div class="map-frame" role="region" aria-label="Map showing company location">
+                <iframe loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-122.5247%2C37.7034%2C-122.3509%2C37.8120&amp;layer=mapnik&amp;marker=37.7749%2C-122.4194" title="Map showing location" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <p class="map-actions"><a href="https://www.openstreetmap.org/?mlat=37.7749&amp;mlon=-122.4194#map=13/37.7749/-122.4194" target="_blank" rel="noopener noreferrer">Open in OpenStreetMap</a></p>
+        </section>
+
+    </main>
+
+    <footer id="footer" class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#top" class="brand">GURU<span class="accent">•</span></a>
+                <p class="muted">Simple tools for modern teams.</p>
+            </div>
+
+
+                    <nav class="footer-nav" aria-label="Footer">
+                    <a href="#top" class="active">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="social muted">🔗 <a href="https://www.instagram.com/syedfaisal4186/">Instagram</a>  <a href="https://github.com/SyedFaisalAhmad">GitHub</a></div>
+        </div>
+
+        <div class="container copyright">© 2025 GURU. All rights reserved.</div>
+    </footer>
+
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const nav = document.getElementById('primary-navigation');
+
+        navToggle.addEventListener('click', () => {
+            const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+            navToggle.setAttribute('aria-expanded', !expanded);
+            nav.classList.toggle('open');
+            navToggle.classList.toggle('open');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!nav.contains(e.target) && !navToggle.contains(e.target)) {
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    navToggle.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                }
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    navToggle.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navToggle.focus();
+                }
+            }
+        });
+
+        const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+        const lightbox = document.querySelector('.lightbox');
+        const lightboxImg = document.querySelector('.lightbox-img');
+        const lightboxClose = document.querySelector('.lightbox-close');
+        let lastGalleryTrigger = null;
+        let currentGalleryIndex = -1;
+
+        function trapFocus(e) {
+            if (e.key !== 'Tab') return;
+            const focusable = Array.from(lightbox.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+                .filter(el => !el.hasAttribute('disabled'));
+            if (!focusable.length) { e.preventDefault(); return; }
+            const first = focusable[0];
+            const last = focusable[focusable.length - 1];
+            if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+            else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+
+        function openLightbox(index) {
+            const src = galleryItems[index].getAttribute('data-src');
+            const srcset = galleryItems[index].getAttribute('data-srcset') || '';
+            const thumbAlt = galleryItems[index].querySelector('img')?.getAttribute('alt') || '';
+            lightboxImg.srcset = srcset;
+            lightboxImg.src = src;
+            lightboxImg.alt = thumbAlt;
+            lightbox.setAttribute('aria-hidden', 'false');
+            const mainEl = document.querySelector('main'); if (mainEl) mainEl.setAttribute('aria-hidden', 'true');
+            document.body.classList.add('no-scroll');
+            lastGalleryTrigger = galleryItems[index];
+            currentGalleryIndex = index;
+            document.addEventListener('keydown', trapFocus);
+            setTimeout(() => lightboxClose.focus(), 50);
+        }
+
+        function closeLightbox() {
+            lightbox.setAttribute('aria-hidden', 'true');
+            lightboxImg.src = '';
+            lightboxImg.srcset = '';
+            const mainEl = document.querySelector('main'); if (mainEl) mainEl.removeAttribute('aria-hidden');
+            document.body.classList.remove('no-scroll');
+            document.removeEventListener('keydown', trapFocus);
+            if (lastGalleryTrigger) lastGalleryTrigger.focus();
+            currentGalleryIndex = -1;
+        }
+
+        galleryItems.forEach((btn, i) => {
+            const img = btn.querySelector('img');
+            if (img) img.setAttribute('loading', 'lazy');
+
+            btn.addEventListener('click', () => openLightbox(i));
+            btn.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(i); }
+            });
+        });
+
+        lightboxClose.addEventListener('click', closeLightbox);
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (lightbox.getAttribute('aria-hidden') === 'false') {
+                if (e.key === 'Escape') { closeLightbox(); }
+                if (e.key === 'ArrowRight') { openLightbox((currentGalleryIndex + 1) % galleryItems.length); }
+                if (e.key === 'ArrowLeft') { openLightbox((currentGalleryIndex - 1 + galleryItems.length) % galleryItems.length); }
+            }
+        });
+
+        const contactForm = document.querySelector('.contact-form');
+        if (contactForm) {
+            const planInput = document.getElementById('contact-plan');
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = document.getElementById('name');
+                const email = document.getElementById('email');
+                const message = document.getElementById('message');
+                const phone = document.getElementById('phone');
+                const status = document.querySelector('.form-status');
+                const selectedPlanEl = document.querySelector('.selected-plan');
+
+                if (!name.value.trim() || !email.value.trim() || !message.value.trim()) {
+                    status.textContent = 'Please fill out name, email and message.';
+                    return;
+                }
+
+                status.textContent = `Thanks ${name.value.split(' ')[0]}! We received your message about "${planInput.value || 'General inquiry'}".`;
+                contactForm.reset();
+                planInput.value = '';
+                if (selectedPlanEl) selectedPlanEl.textContent = '';
+            });
+            };
+
+            document.querySelectorAll('.plan-contact').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const plan = btn.dataset.plan || '';
+                    const target = document.getElementById('contact-plan');
+                    if (target) target.value = plan;
+                    const selectedPlanEl = document.querySelector('.selected-plan');
+                    if (selectedPlanEl) selectedPlanEl.textContent = plan ? `Inquiry: ${plan}` : '';
+                    const nameField = document.getElementById('name');
+                    const contactSection = document.getElementById('contact');
+                    contactSection.scrollIntoView({behavior:'smooth', block:'center'});
+                    setTimeout(() => nameField.focus(), 550);
+                    // close mobile nav if open
+                    if (nav.classList.contains('open')) {
+                        nav.classList.remove('open');
+                        navToggle.classList.remove('open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            });
+
+            // Smooth center-scroll for internal anchors
+            document.addEventListener('click', (e) => {
+                const a = e.target.closest('a[href^="#"]');
+                if (!a) return;
+                const href = a.getAttribute('href');
+                if (!href || href === '#' || href === '#!') return;
+                const id = href.slice(1);
+                const target = document.getElementById(id);
+                if (!target) return;
+                e.preventDefault();
+                // close mobile nav if open
+                if (nav.classList.contains('open')) {
+                    nav.classList.remove('open');
+                    navToggle.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                }
+                target.scrollIntoView({behavior: 'smooth', block: 'center'});
+                const focusEl = target.querySelector('h2, h1, [tabindex], button, a, input, textarea');
+                const elToFocus = focusEl || target;
+                const hadTab = elToFocus.hasAttribute('tabindex');
+                if (!hadTab) elToFocus.setAttribute('tabindex', '-1');
+                setTimeout(() => { elToFocus.focus(); if (!hadTab) elToFocus.removeAttribute('tabindex'); }, 550);
+            });
+
+            function centerHashTarget() {
+                if (location.hash) {
+                    const id = location.hash.slice(1);
+                    const t = document.getElementById(id);
+                    if (t) {
+                        setTimeout(() => {
+                            t.scrollIntoView({behavior:'smooth', block:'center'});
+                            const focusEl = t.querySelector('h2, h1, [tabindex], button, a, input, textarea');
+                            const elToFocus = focusEl || t;
+                            const hadTab = elToFocus.hasAttribute('tabindex');
+                            if (!hadTab) elToFocus.setAttribute('tabindex', '-1');
+                            setTimeout(() => { elToFocus.focus(); if (!hadTab) elToFocus.removeAttribute('tabindex'); }, 300);
+                        }, 120);
+                    }
+                }
+            }
+
+            window.addEventListener('load', centerHashTarget);
+            window.addEventListener('hashchange', centerHashTarget);
+        
+
+        (function () {
+            const carousel = document.querySelector('.carousel');
+            if (!carousel) return;
+            const slidesEl = carousel.querySelector('.slides');
+            const slides = Array.from(carousel.querySelectorAll('.slide'));
+            const prev = carousel.querySelector('.carousel-prev');
+            const next = carousel.querySelector('.carousel-next');
+            const dotsEl = carousel.querySelector('.carousel-dots');
+            let index = 0;
+            let autoplayId = null;
+            let touchStartX = 0;
+            let touchDeltaX = 0;
+
+            let isAnimating = false;
+            function renderDots() {
+                dotsEl.innerHTML = '';
+                slides.forEach((_, i) => {
+                    slides[i].id = `carousel-slide-${i}`;
+                    slides[i].setAttribute('tabindex', '-1');
+
+                    const btn = document.createElement('button');
+                    btn.setAttribute('aria-label', `Slide ${i + 1}`);
+                    btn.setAttribute('role', 'tab');
+                    btn.setAttribute('aria-controls', slides[i].id);
+                    btn.type = 'button';
+                    btn.dataset.index = i;
+                    btn.addEventListener('click', () => goTo(i, true));
+                    dotsEl.appendChild(btn);
+                });
+            }
+
+            function updateBase() {
+                slidesEl.style.transform = `translate3d(-${index * 100}%, 0, 0)`;
+                slides.forEach((s, i) => s.setAttribute('aria-hidden', i === index ? 'false' : 'true'));
+                dotsEl.querySelectorAll('button').forEach((b) => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+                const active = dotsEl.querySelector(`button[data-index="${index}"]`);
+                if (active) { active.classList.add('active'); active.setAttribute('aria-selected', 'true'); }
+            }
+
+            function goTo(i, stopAutoplay = false) {
+                if (isAnimating || index === i) return;
+                index = (i + slides.length) % slides.length;
+                slidesEl.style.willChange = 'transform';
+                requestAnimationFrame(() => {
+                    update();
+                    isAnimating = true;
+                    setTimeout(() => { isAnimating = false; slidesEl.style.willChange = 'auto'; }, 420);
+                });
+                if (stopAutoplay) { clearInterval(autoplayId); }
+            }
+
+            function nextSlide() { goTo(index + 1); }
+            function prevSlide() { goTo(index - 1); }
+
+            prev.addEventListener('click', () => { prevSlide(); });
+            next.addEventListener('click', () => { nextSlide(); });
+
+            slidesEl.addEventListener('touchstart', (e) => {
+                touchStartX = e.touches[0].clientX;
+                touchDeltaX = 0;
+                clearInterval(autoplayId);
+            }, {passive: true});
+
+            slidesEl.addEventListener('touchmove', (e) => {
+                touchDeltaX = e.touches[0].clientX - touchStartX;
+            }, {passive: true});
+
+            slidesEl.addEventListener('touchend', () => {
+                if (Math.abs(touchDeltaX) > 40) {
+                    if (touchDeltaX < 0) nextSlide(); else prevSlide();
+                }
+                touchStartX = 0; touchDeltaX = 0;
+                startAutoplay();
+            });
+
+            carousel.addEventListener('mouseenter', () => clearInterval(autoplayId));
+            carousel.addEventListener('mouseleave', startAutoplay);
+            carousel.addEventListener('focusin', () => clearInterval(autoplayId));
+            carousel.addEventListener('focusout', startAutoplay);
+
+            document.addEventListener('keydown', (e) => {
+                const active = document.activeElement;
+                if (active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.isContentEditable)) return;
+                if (e.key === 'ArrowLeft') prevSlide();
+                if (e.key === 'ArrowRight') nextSlide();
+            });
+
+            const announcer = document.createElement('div');
+            announcer.className = 'visually-hidden';
+            announcer.setAttribute('role', 'status');
+            announcer.setAttribute('aria-live', 'polite');
+            announcer.setAttribute('aria-atomic', 'true');
+            carousel.appendChild(announcer);
+
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) clearInterval(autoplayId); else startAutoplay();
+            });
+
+            function startAutoplay() {
+                clearInterval(autoplayId);
+                autoplayId = setInterval(() => { nextSlide(); }, 4200);
+            }
+
+            function update() {
+                updateBase();
+                const caption = slides[index].querySelector('.slide-caption')?.textContent || '';
+                announcer.textContent = `Slide ${index + 1} of ${slides.length}: ${caption}`;
+            }
+
+            renderDots();
+            update();
+            startAutoplay();
+        })();
+
+        (function () {
+            const navLinks = Array.from(document.querySelectorAll('.nav-list a'));
+            const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+            function onScroll() {
+                const y = window.scrollY + 120;
+                let currentIndex = 0;
+                sections.forEach((sec, i) => {
+                    if (sec.offsetTop <= y) currentIndex = i;
+                });
+                navLinks.forEach(l => l.classList.remove('active'));
+                if (navLinks[currentIndex]) navLinks[currentIndex].classList.add('active');
+            }
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+        })();
+    </script>
+</body>
+</html>
